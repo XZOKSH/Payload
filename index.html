@@ -82,82 +82,107 @@
 
     <style id="barhoma-gold-design">
         :root {
-            --barhoma-gold: #e7bd55;
-            --barhoma-gold-light: #ffe6a0;
-            --barhoma-gold-deep: #9c7020;
-            --barhoma-dark: #100e09;
-            --barhoma-panel: #211b10;
+            color-scheme: dark;
+            --bh-gold: #e6b94f;
+            --bh-light: #ffe7a1;
+            --bh-bg: #100d07;
+            --bh-card: #21190b;
         }
-        html, body { background: var(--barhoma-dark) !important; color: var(--barhoma-gold-light) !important; }
-        body { min-height: 100%; }
-        .mainContainer { background: radial-gradient(ellipse at 50% 0%, #3a2b0d 0%, #17130b 48%, #0c0b08 100%) !important; }
-        #initial-screen, #exploit-main-screen { background: transparent !important; color: var(--barhoma-gold-light) !important; }
+        html, body {
+            min-height: 100%;
+            background: #100d07 !important;
+            color: var(--bh-light) !important;
+        }
+        body, .mainContainer {
+            background: radial-gradient(ellipse at 50% 0%, #4a350d 0%, #211807 42%, #100d07 100%) !important;
+            color: var(--bh-light) !important;
+        }
+        .mainContainer { min-height: 100vh; }
+        #initial-screen, #exploit-main-screen {
+            background: transparent !important;
+            color: var(--bh-light) !important;
+        }
+        /* One single centered brand element */
         .barhoma-brand {
-            position: absolute; left: 50%; top: 0; transform: translateX(-50%);
-            min-width: max-content; text-align: center; pointer-events: none;
-            padding: 2px 16px 8px; z-index: 20;
-            text-shadow: 0 2px 18px rgba(231,189,85,.28);
+            position: fixed !important;
+            top: 12px !important;
+            left: 50% !important;
+            right: auto !important;
+            transform: translateX(-50%) !important;
+            z-index: 9999 !important;
+            display: block !important;
+            min-width: max-content;
+            padding: 8px 20px 10px !important;
+            text-align: center;
+            pointer-events: none;
+            border: 1px solid rgba(230,185,79,.42) !important;
+            border-radius: 14px !important;
+            background: rgba(16,13,7,.92) !important;
+            box-shadow: 0 5px 28px rgba(230,185,79,.16) !important;
         }
         .barhoma-brand-name {
-            color: var(--barhoma-gold-light); font-size: clamp(22px, 4vw, 34px);
-            line-height: 1.05; font-weight: 900; letter-spacing: .18em;
+            display: block;
+            color: var(--bh-light) !important;
+            font-size: clamp(22px, 4vw, 32px) !important;
+            font-weight: 900 !important;
+            letter-spacing: .16em !important;
+            line-height: 1.05 !important;
+            text-shadow: 0 0 16px rgba(230,185,79,.35) !important;
         }
         .barhoma-brand-credit {
-            color: var(--barhoma-gold); font-size: 11px; letter-spacing: .22em;
-            margin-top: 5px; text-transform: none; font-weight: 600;
+            display: block;
+            margin-top: 5px !important;
+            color: var(--bh-gold) !important;
+            font-size: 11px !important;
+            font-weight: 700 !important;
+            letter-spacing: .2em !important;
         }
-        .bg-gray-900, .bg-gray-800 { background-color: var(--barhoma-dark) !important; }
-        .bg-gray-800 { background: linear-gradient(145deg, #292111, #17130b) !important; }
-        .bg-gray-700, .bg-gray-700\/60 { background-color: #3a2c12 !important; }
-        .text-white, .text-white\/90, .text-white\/80, .text-white\/70 { color: var(--barhoma-gold-light) !important; }
-        .text-blue-500, .text-blue-600 { color: var(--barhoma-gold) !important; }
-        button, .settings-btn, .about-btn, .theme-btn {
-            border-color: rgba(231,189,85,.48) !important;
+        #initial-screen { padding-top: 115px !important; }
+        .bg-gray-900, .bg-gray-800, .bg-gray-700, .bg-gray-700\\/60,
+        .bg-black, .bg-slate-900, .bg-slate-800 {
+            background-color: var(--bh-card) !important;
+        }
+        .bg-gray-800, .bg-slate-800 {
+            background: linear-gradient(145deg, #38290d, #1b1509) !important;
+        }
+        .text-white, .text-white\\/90, .text-white\\/80, .text-white\\/70,
+        .text-gray-100, .text-gray-200, .text-gray-300 {
+            color: var(--bh-light) !important;
+        }
+        .text-blue-500, .text-blue-600, .text-indigo-400, .text-indigo-500 {
+            color: var(--bh-gold) !important;
+        }
+        button, select, input, textarea {
+            border-color: rgba(230,185,79,.55) !important;
         }
         button:not(#pslogo) {
-            background-color: #4a3712 !important; color: #ffe6a0 !important;
-            box-shadow: inset 0 0 0 1px rgba(231,189,85,.12);
+            background: linear-gradient(135deg, #6b4c13, #39280a) !important;
+            color: #fff0bd !important;
+            box-shadow: inset 0 0 0 1px rgba(255,231,161,.12), 0 3px 12px rgba(0,0,0,.22) !important;
         }
-        button:not(#pslogo):hover { background-color: #654b18 !important; }
-        input, select, textarea { accent-color: var(--barhoma-gold) !important; }
-        #ps-logo { fill: var(--barhoma-gold) !important; }
-        #ps-logo-container { background: rgba(231,189,85,.08) !important; border: 1px solid rgba(231,189,85,.45); box-shadow: 0 0 35px rgba(231,189,85,.12); }
+        button:not(#pslogo):hover {
+            background: linear-gradient(135deg, #8a641b, #50380c) !important;
+        }
+        #ps-logo-container {
+            background: rgba(230,185,79,.1) !important;
+            border: 1px solid rgba(230,185,79,.65) !important;
+            box-shadow: 0 0 38px rgba(230,185,79,.2) !important;
+        }
+        #ps-logo { fill: var(--bh-gold) !important; }
+        a { color: var(--bh-light) !important; }
+        hr, .border, [class*="border-gray"], [class*="border-white"] {
+            border-color: rgba(230,185,79,.25) !important;
+        }
+        input, select, textarea {
+            background: #171106 !important;
+            color: var(--bh-light) !important;
+            accent-color: var(--bh-gold) !important;
+        }
         #DebugConsole, #console { color: #f5d889 !important; }
-        .compatibilityMessage, #exploit-status-panel, .rounded-lg { border-color: rgba(231,189,85,.2); }
-        a { color: var(--barhoma-gold-light); }
         @media (max-width: 640px) {
-            .barhoma-brand { top: 54px; }
-            #initial-screen { padding-top: 118px !important; }
+            .barhoma-brand { top: 8px !important; }
+            #initial-screen { padding-top: 112px !important; }
         }
-    </style>
-
-
-    <style id="barhoma-gold-overrides-v2">
-      :root { color-scheme: dark; --bh-gold:#e6b94f; --bh-light:#ffe7a1; --bh-deep:#8a621b; --bh-bg:#100d07; --bh-card:#21190b; }
-      html, body { min-height:100%; background:#100d07 !important; color:var(--bh-light) !important; }
-      body, body.bg-gray-900, .mainContainer { background:radial-gradient(ellipse at 50% 0%,#4a350d 0%,#211807 42%,#100d07 100%) !important; color:var(--bh-light) !important; }
-      .mainContainer { min-height:100vh; }
-      /* Gold header branding, anchored at the top */
-      .barhoma-brand { position:fixed !important; top:12px !important; left:50% !important; right:auto !important; transform:translateX(-50%) !important; z-index:9999 !important; padding:7px 18px 9px !important; border:1px solid rgba(230,185,79,.38) !important; border-radius:14px !important; background:rgba(16,13,7,.88) !important; box-shadow:0 5px 28px rgba(230,185,79,.16) !important; }
-      .barhoma-brand-name { color:#ffe7a1 !important; font-size:clamp(22px,4vw,32px) !important; font-weight:900 !important; letter-spacing:.16em !important; line-height:1.05 !important; text-shadow:0 0 16px rgba(230,185,79,.35) !important; }
-      .barhoma-brand-credit { color:#e6b94f !important; font-size:11px !important; font-weight:700 !important; letter-spacing:.2em !important; margin-top:5px !important; }
-      #initial-screen { padding-top:115px !important; background:transparent !important; color:var(--bh-light) !important; }
-      #exploit-main-screen { background:transparent !important; color:var(--bh-light) !important; }
-      /* Recolor existing surfaces without changing their behavior */
-      .bg-gray-900, .bg-gray-800, .bg-gray-700, .bg-gray-700\/60, .bg-black, .bg-slate-900, .bg-slate-800 { background-color:#21190b !important; }
-      .bg-gray-800, .bg-slate-800 { background:linear-gradient(145deg,#38290d,#1b1509) !important; }
-      .text-white, .text-white\/90, .text-white\/80, .text-white\/70, .text-gray-100, .text-gray-200, .text-gray-300 { color:var(--bh-light) !important; }
-      .text-blue-500, .text-blue-600, .text-indigo-400, .text-indigo-500 { color:var(--bh-gold) !important; }
-      button, select, input, textarea { border-color:rgba(230,185,79,.55) !important; }
-      button:not(#pslogo) { background:linear-gradient(135deg,#6b4c13,#39280a) !important; color:#fff0bd !important; box-shadow:inset 0 0 0 1px rgba(255,231,161,.12),0 3px 12px rgba(0,0,0,.22) !important; }
-      button:not(#pslogo):hover { background:linear-gradient(135deg,#8a641b,#50380c) !important; }
-      #ps-logo-container { background:rgba(230,185,79,.1) !important; border:1px solid rgba(230,185,79,.65) !important; box-shadow:0 0 38px rgba(230,185,79,.2) !important; }
-      #ps-logo { fill:var(--bh-gold) !important; }
-      a { color:var(--bh-light) !important; }
-      hr, .border, [class*="border-gray"], [class*="border-white"] { border-color:rgba(230,185,79,.25) !important; }
-      input, select, textarea { background:#171106 !important; color:var(--bh-light) !important; accent-color:var(--bh-gold) !important; }
-      #DebugConsole, #console { color:#f5d889 !important; }
-      @media(max-width:640px){ .barhoma-brand{top:8px !important;} #initial-screen{padding-top:112px !important;} }
     </style>
 
 </head>
