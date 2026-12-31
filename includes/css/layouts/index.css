@@ -958,3 +958,25 @@ html[dir="rtl"] #autoJbTimer {
     flex-wrap: wrap;
     justify-content: center;
 }
+/* BARHOMA signature — visual-only page branding */
+body::before {
+    content: "BARHOMA\\A coded by Zika";
+    white-space: pre;
+    position: fixed;
+    z-index: 99999;
+    top: 7px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: max-content;
+    max-width: 90vw;
+    text-align: center;
+    color: #e4bd63;
+    font-family: Arial, sans-serif;
+    font-weight: 800;
+    font-size: 17px;
+    line-height: 1.25;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(214, 173, 85, .35);
+    pointer-events: none;
+}
+.mainContainer { padding-top: 48px !important; }
