@@ -269,3 +269,58 @@ input[type="radio"]:checked {
     border-color: #d1d5db;
     /* Approximation for gray-300 */
 }
+
+/* BARHOMA gold & black theme — visual-only overrides */
+:root {
+    color-scheme: dark;
+    --bh-gold: #d6ad55;
+    --bh-gold-bright: #f2d27a;
+    --bh-gold-dark: #8f6a22;
+    --bh-black: #050505;
+    --bh-panel: #111111;
+}
+html, body, #initial-screen, #exploit-main-screen,
+.mainContainer, #exploitContainer {
+    background-color: var(--bh-black) !important;
+    color: #f4e7c2 !important;
+}
+.bg-gray-900, .bg-gray-800, .bg-gray-700,
+.bg-gray-700\\/60, select option {
+    background-color: #101010 !important;
+}
+.bg-blue-600, .hover\\:bg-blue-700:hover,
+input[type="radio"]:checked, .fwSelected {
+    background-color: var(--bh-gold-dark) !important;
+    color: #fff7df !important;
+}
+#ps-logo { fill: var(--bh-gold) !important; }
+button, .tabs, #autoJbTimer, #exploitRun,
+#initial-screen header, #exploit-status-panel,
+#payloadsGrid, .payload {
+    border-color: rgba(214, 173, 85, .55) !important;
+}
+button:hover, .hover\\:bg-gray-700:hover,
+.hover\\:bg-white\\/10:hover {
+    background-color: rgba(214, 173, 85, .16) !important;
+}
+.text-blue-500, .border-blue-500,
+::-webkit-scrollbar-thumb {
+    color: var(--bh-gold-bright) !important;
+    border-color: var(--bh-gold) !important;
+    background: var(--bh-gold-dark) !important;
+}
+.text-white, .text-white\\/70, .text-white\\/80,
+.text-white\\/90, label, p, h1, h2, h3, h4 {
+    color: #f4e7c2;
+}
+input, select, textarea {
+    background-color: #090909 !important;
+    color: #f4e7c2 !important;
+    border-color: rgba(214, 173, 85, .55) !important;
+}
+.category-tools, .category-advanced, .category-linux,
+.category-homebrew {
+    background-color: rgba(214, 173, 85, .13) !important;
+    color: var(--bh-gold-bright) !important;
+    border: 1px solid rgba(214, 173, 85, .35) !important;
+}
